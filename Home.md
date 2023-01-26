@@ -10,5 +10,5 @@ The team that originally began with 4 undergrads has expanded to 6 members now. 
 * Ariba Bashar
 * Khushnood Bilal
 * Syed Mohd Hamza Husain
-* Shaikh Suzain
+* Shaikh Suzain <br>
 We work as a team and hope to reach the world out there, help everyone we could and bring peace to the world.
